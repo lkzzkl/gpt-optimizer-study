@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "step": 5000,
+  "tokens": 92160000,
+  "train_seconds": 1307.8511327030092,
+  "checkpoint_seconds": 40.52650821899897,
+  "wall_seconds": 1368.8877701209994,
+  "endpoint_scores": {
+    "loss": 1.6526942253112793,
+    "perplexity": 5.221027519351958,
+    "bits_per_character": 2.38433376296241
+  },
+  "best_val_loss": 1.508529394865036,
+  "tokens_per_second": 70466.73562114655,
+  "peak_memory_bytes": 20564190720,
+  "budget": "tokens",
+  "output": "results/sgdm-default"
+}
